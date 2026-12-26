@@ -1,0 +1,17 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.local-tls
+*.key
+*.pem
+.DS_Store
+
+staging
+
+forge-dist
+
+.git
+.vercel
+docs

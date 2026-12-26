@@ -1,0 +1,546 @@
+.forge {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: #111315;
+  color: #f7fafc;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0 4vw 48px;
+}
+.fhead,
+.fhead > div,
+.ftitle,
+.ftitle > div,
+.fmeta,
+.factions,
+.flesson,
+.fcolors,
+.fchips,
+.ftray,
+.fideas,
+.fmodes,
+.lessonStrip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.fhead,
+.ftitle,
+.fmeta {
+  justify-content: space-between;
+}
+.fhead,
+.fbody {
+  max-width: 1320px;
+  margin: auto;
+}
+.fhead {
+  font-weight: 650;
+  letter-spacing: -0.8px;
+  font-size: 23px;
+  padding: 18px 0;
+  border-bottom: 1px solid #34373d;
+}
+.fhead small,
+.flesson small,
+.fmeta {
+  font:
+    11px ui-monospace,
+    monospace;
+  letter-spacing: 0.6px;
+  color: #acb6bd;
+  text-transform: uppercase;
+}
+.fhead small {
+  border-left: 1px solid #3a4145;
+  padding-left: 14px;
+}
+.forge button svg,
+.lessonStrip svg,
+.forgeLink svg {
+  width: 18px;
+  height: 18px;
+}
+.fhead > div > svg,
+.forge .lit,
+.flesson small,
+.forgeLink {
+  color: var(--lime);
+}
+.forge .fshow,
+.forgeLink {
+  border: 1px solid #40473d;
+  padding: 9px 13px;
+  border-radius: 11px;
+  font-size: 13px;
+  gap: 8px;
+  background: #23291e;
+}
+.fbody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 362px;
+  gap: 4vw;
+  align-items: start;
+  padding-top: 24px;
+}
+.fleft {
+  width: 100%;
+  min-width: 0;
+  max-width: min(100%, max(550px, 86vh));
+  justify-self: center;
+  position: sticky;
+  top: 15px;
+}
+.ftitle h2 {
+  margin: 0;
+  font-size: clamp(18px, 2vw, 26px);
+  letter-spacing: -0.7px;
+  overflow-wrap: anywhere;
+}
+.ftitle {
+  margin-bottom: 14px;
+  gap: 8px;
+}
+.fboard {
+  position: relative;
+  aspect-ratio: 180/140;
+  touch-action: none;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #eef3f5;
+  cursor: grab;
+  user-select: none;
+}
+.fboard:active {
+  cursor: grabbing;
+}
+.fboard > div:first-child,
+.fboard > div > svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+.fbox {
+  position: absolute;
+  border: 1.5px dashed #086dc7;
+  pointer-events: none;
+}
+.fbox:before,
+.fbox:after {
+  content: '';
+  display: block;
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid #086dc7;
+  background: white;
+  border-radius: 2px;
+  top: -5px;
+  left: -5px;
+}
+.fbox:after {
+  top: auto;
+  left: auto;
+  bottom: -5px;
+  right: -5px;
+}
+.fmeta {
+  margin: 13px 0;
+  font-size: 10px;
+}
+.ftray,
+.fideas {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ftray button,
+.fideas button,
+.fmodes button {
+  color: #d3d7dc;
+  background: #25282d;
+  padding: 8px 10px;
+  border-radius: 9px;
+  font-size: 12px;
+  border: 1px solid transparent;
+  gap: 7px;
+}
+.ftray button:hover,
+.fideas button:hover,
+.fmodes button:hover {
+  color: white;
+  background: #34383f;
+}
+.ftray .chosen,
+.fmodes .chosen {
+  border-color: #a4cb66;
+  color: var(--lime);
+  background: #252d1c;
+}
+.ftray i {
+  box-shadow: none;
+}
+.flesson {
+  padding: 16px;
+  margin: 16px 0;
+  background: #202526;
+  border: 1px solid #373f41;
+  border-radius: 14px;
+  justify-content: space-between;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.flesson div {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.flesson button,
+.ftitle button,
+.fhead button:not(.fshow) {
+  height: 32px;
+  min-width: 30px;
+  border-radius: 8px;
+}
+.flesson button {
+  background: #34393d;
+}
+.fgroup {
+  border: 1px solid #35383d;
+  background: #1c1f22;
+  border-radius: 17px;
+  padding: 17px;
+  margin: 0 0 14px;
+  min-width: 0;
+  width: 100%;
+}
+.fgroup b {
+  font-size: 15px;
+  letter-spacing: -0.2px;
+}
+.ftitle > div {
+  gap: 4px;
+}
+.forge select,
+.forge input,
+.forge textarea,
+.topicField {
+  background: #101215;
+  color: white;
+  border: 1px solid #383e44;
+  border-radius: 9px;
+  padding: 10px;
+  line-height: 1.45;
+  width: 100%;
+  font-family: inherit;
+  font-size: 14px;
+}
+.forge select {
+  width: auto;
+  padding: 6px;
+  font-size: 12px;
+}
+.forge textarea {
+  resize: vertical;
+  min-height: 82px;
+  margin: 12px 0 6px;
+  line-height: 1.4;
+}
+.forge textarea:focus,
+.forge input:focus {
+  outline: 1px solid var(--lime);
+}
+.fmodes {
+  gap: 4px;
+}
+.fmodes button {
+  flex: 1;
+  padding: 8px 4px;
+  white-space: nowrap;
+}
+.fideas button {
+  padding: 5px 7px;
+  color: #b8c0c7;
+  font-size: 11px;
+}
+.factions {
+  margin-top: 16px;
+  gap: 8px;
+}
+.factions button {
+  height: 43px;
+  border-radius: 11px;
+  font-size: 14px;
+}
+.factions .primary {
+  flex: 1;
+}
+.factions button:not(.primary) {
+  background: #353b43;
+  width: 44px;
+}
+.factions .recording {
+  color: #ff817c;
+}
+.forge .fgroup p {
+  font-size: 12px;
+  margin: 10px 0 0;
+  line-height: 1.45;
+}
+.fcolors {
+  margin: 14px 0;
+  gap: 8px;
+}
+.fcolors button {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: white;
+}
+.fnums {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+.fnums label {
+  font-size: 11px;
+  color: #b4bec6;
+}
+.fnums input {
+  margin-top: 4px;
+  padding: 7px;
+}
+.freturn {
+  font-size: 14px;
+  margin: 5px 0;
+  color: var(--lime);
+}
+.spin {
+  animation: turn 1s linear infinite;
+}
+@keyframes turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.lessonStrip {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  background: #101316ed;
+  color: white;
+  padding: 10px 14px;
+  font-size: 13px;
+  max-width: 75%;
+  width: max-content;
+  border-radius: 13px;
+  line-height: 1.4;
+}
+.lessonStrip b {
+  color: var(--lime);
+  white-space: nowrap;
+}
+.room .right .forgeLink {
+  min-width: 37px;
+}
+@media (max-width: 870px) {
+  .fbody {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .fleft {
+    position: static;
+  }
+  .fhead small {
+    display: none;
+  }
+  .fhead {
+    padding: 13px 0;
+    font-size: 20px;
+  }
+  .fbody {
+    padding-top: 16px;
+  }
+  .fgroup {
+    padding: 13px;
+  }
+  .fhead > div {
+    gap: 6px;
+  }
+  .forge .fshow {
+    font-size: 11px;
+    padding: 7px;
+  }
+  .lessonStrip {
+    bottom: 72px;
+    width: 94%;
+    max-width: 94%;
+    font-size: 12px;
+  }
+  .room .right .forgeLink {
+    padding: 8px;
+  }
+  .room .right .forgeLink span {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .home .right .studioLink {
+    font-size: 0;
+    gap: 0;
+  }
+  .home .right {
+    gap: 10px;
+  }
+  .home .forgeLink {
+    padding: 7px 9px;
+    font-size: 12px;
+  }
+  .fmeta {
+    font-size: 9px;
+  }
+  .lessonStrip {
+    gap: 5px;
+  }
+  .fcolors {
+    gap: 6px;
+  }
+  .room header .status {
+    max-width: 44%;
+    white-space: normal;
+  }
+}
+.forge .restore {
+  background: #253026;
+  color: var(--lime);
+  padding: 8px 12px;
+  margin: 0 0 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.forge .fboard {
+  background-color: #f6fafb;
+  background-image:
+    linear-gradient(90deg, #c6d3df50 1px, transparent 1px),
+    linear-gradient(#c6d3df50 1px, transparent 1px);
+  background-size: 5.55556% 7.142857%;
+}
+.fmodes:has(button:nth-child(5)) button {
+  font-size: 11.5px;
+  padding: 8px 3px;
+}
+.pieceEditor select {
+  width: 100%;
+  background: #242931;
+  color: white;
+  padding: 6px;
+  border-radius: 6px;
+}
+.pieceEditor button {
+  margin-top: 8px;
+}
+.pieceEditor,
+.solidEditor {
+  margin: 10px 0;
+  font-size: 12px;
+  color: #bac5cf;
+}
+.pieceEditor summary,
+.solidEditor summary {
+  cursor: pointer;
+  padding: 5px 0;
+}
+.solidEditor label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 5px;
+}
+.solidEditor input {
+  width: 28px;
+  padding: 0;
+}
+.placePanel {
+  position: absolute;
+  right: 15px;
+  top: 70px;
+  padding: 8px;
+  display: grid;
+  max-width: 160px;
+  gap: 9px;
+  background: #101316ee;
+  border-radius: 12px;
+  font-size: 13px;
+  color: #e7ecef;
+}
+.placePanel button {
+  border-radius: 7px;
+  padding: 8px 11px;
+  background: #384048;
+}
+.placePanel .placing {
+  background: var(--lime);
+  color: #111;
+}
+.placePanel select,
+.placePanel input {
+  width: 100%;
+  min-width: 0;
+  max-width: 142px;
+  accent-color: var(--lime);
+}
+.placePanel small {
+  color: var(--lime);
+}
+@media (max-width: 600px) {
+  .placePanel {
+    right: 8px;
+    top: 55px;
+    max-width: 117px;
+    font-size: 11px;
+  }
+  .placePanel input,
+  .placePanel select {
+    max-width: 98px;
+  }
+}
+.planeButtons {
+  position: absolute;
+  left: 50%;
+  top: 13px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: #101619e8;
+  border: 1px solid #ffffff24;
+  border-radius: 12px;
+}
+.planeButtons button {
+  font-size: 13px;
+  color: white;
+  border-radius: 8px;
+  white-space: nowrap;
+  padding: 8px 12px;
+  background: #273037;
+}
+.planeButtons button:hover {
+  background: #40515c;
+}
+.planeButtons .finishPlane {
+  color: #121618;
+  background: var(--lime);
+}
+@media (max-width: 780px) {
+  .planeButtons {
+    top: 56px;
+    left: 12px;
+    transform: none;
+  }
+  .planeButtons button {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+}

@@ -1,0 +1,240 @@
+.studio {
+  position: fixed;
+  inset: 0;
+  background: #111315;
+  z-index: 40;
+  overflow: auto;
+  padding: 0 5vw 48px;
+  overscroll-behavior: contain;
+}
+.sthead,
+.sthead h2,
+.strow,
+.tabs,
+.xy,
+.strow div,
+.studioLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sthead,
+.strow {
+  justify-content: space-between;
+}
+.sthead,
+.stbody {
+  max-width: 1380px;
+  margin: auto;
+}
+.sthead {
+  padding: 21px 0;
+  border-bottom: 1px solid #34383a;
+}
+.sthead h2 {
+  font-size: 22px;
+  margin: 0;
+  letter-spacing: -0.7px;
+}
+.sthead h2 svg,
+.studioLink,
+.inspect strong {
+  color: var(--lime);
+}
+.stbody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 284px;
+  gap: 32px;
+  margin-top: 24px;
+}
+.tabs {
+  margin-bottom: 16px;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.tabs button {
+  border-radius: 8px;
+  padding: 11px 14px;
+  color: #bfc3c5;
+  background: #23262b;
+  font-size: 14px;
+}
+.tabs .on {
+  color: #121415;
+  background: var(--lime);
+}
+.studio h3 {
+  margin: 0 0 15px;
+  font-size: 16px;
+}
+.parts,
+.xy {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.parts button {
+  flex-direction: column;
+  background: #24282b;
+  border-radius: 11px;
+  padding: 12px;
+  font-size: 13px;
+}
+.parts svg {
+  height: 39px;
+  width: 75px;
+}
+.paper {
+  aspect-ratio: 297/210;
+  position: relative;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.paper svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.paper:active {
+  cursor: grabbing;
+}
+.outline {
+  position: absolute;
+  outline: 2px dashed #0873da;
+  outline-offset: 2px;
+  pointer-events: none;
+}
+.strow {
+  font-size: 13px;
+  margin: 14px 0;
+}
+.strow svg {
+  width: 17px;
+}
+.studio p {
+  font-size: 13px;
+  line-height: 1.45;
+}
+.inspect {
+  padding: 0 0 16px;
+  border-bottom: 1px solid #333;
+  margin: 15px 0;
+}
+.inspect p {
+  margin: 12px 0 6px;
+}
+.xy input {
+  width: 70%;
+  border: 1px solid #474c51;
+  background: #24282b;
+  padding: 8px;
+  border-radius: 8px;
+}
+.studio aside > button {
+  width: 100%;
+  margin: 5px 0;
+  height: 44px;
+  font-size: 14px;
+}
+.studio aside > a {
+  display: block;
+  font-size: 14px;
+  margin-top: 17px;
+  color: var(--lime);
+}
+@media (max-width: 840px) {
+  .stbody {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .tabs button {
+    padding: 10px 7px;
+    font-size: 12px;
+  }
+  .sthead {
+    padding: 15px 0;
+  }
+  .studio {
+    padding: 0 3vw 40px;
+  }
+  .parts {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .parts button {
+    padding: 9px 3px;
+    font-size: 12px;
+  }
+  .parts svg {
+    width: 54px;
+  }
+  .home header .help {
+    font-size: 0;
+    gap: 0;
+  }
+  .studioLink {
+    font-size: 13px;
+    gap: 6px;
+  }
+}
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+  body:has(.studio) * {
+    visibility: hidden;
+  }
+  body:has(.studio) .paper,
+  body:has(.studio) .paper * {
+    visibility: visible;
+  }
+  .studio .outline {
+    display: none;
+  }
+  .studio .paper {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 297mm;
+    height: 210mm;
+  }
+  .studio {
+    overflow: visible;
+    padding: 0;
+  }
+  .studio .paper svg {
+    width: 297mm;
+    height: 210mm;
+  }
+  body:has(.studio),
+  body:has(.studio) .home {
+    height: 210mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+}
+@media (max-width: 760px) {
+  .tools:has([aria-label='Measure']) .icon {
+    min-width: min(10.4vw, 38px);
+  }
+  .home header .right {
+    gap: 14px;
+  }
+}
+@media (min-width: 761px) {
+  .home header .right {
+    gap: 28px;
+  }
+  .studioLink {
+    font-size: 14px;
+  }
+}
+@media (max-height: 600px) and (min-height: 531px) {
+  .tools {
+    gap: 1px;
+  }
+  .tools .icon {
+    height: 33px;
+  }
+}

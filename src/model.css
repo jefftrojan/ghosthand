@@ -1,0 +1,144 @@
+.modelTools,
+.viewActions,
+.fhead .viewSwitch {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.modelTools {
+  padding: 6px;
+  background: #24292e;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+.modelTools button,
+.fhead .viewSwitch button,
+.viewActions button {
+  font-size: 12px;
+  font-weight: 550;
+  padding: 9px 11px;
+  gap: 6px;
+  white-space: nowrap;
+  border-radius: 8px;
+}
+.modelTools button:nth-last-child(2) {
+  margin-left: auto;
+}
+.modelTools button[aria-pressed='true'],
+.fhead .viewSwitch button[aria-pressed='true'] {
+  background: var(--lime);
+  color: #192310;
+}
+.fhead .viewSwitch {
+  background: #22282d;
+  border-radius: 10px;
+  padding: 3px;
+}
+.modelCanvas {
+  border-radius: 14px;
+  position: relative;
+  aspect-ratio: 1.5;
+  background: radial-gradient(ellipse at 50% 35%, #f7fcff, #b4c3cf);
+  overflow: hidden;
+  isolation: isolate;
+}
+.modelCanvas canvas {
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+.modelCanvas canvas:active {
+  cursor: grabbing;
+}
+.modelCanvas p {
+  color: #333;
+  padding: 24px;
+}
+.partLabels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+.partLabels span {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  max-width: 130px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  background: #101c2be8;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+.viewActions {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  z-index: 2;
+}
+.viewActions button {
+  height: 30px;
+  background: #203141e6;
+}
+.modelView small {
+  font-size: 12px;
+  color: #b4bdc4;
+  display: block;
+  margin: 9px 0;
+}
+@media (max-width: 670px) {
+  .modelTools {
+    gap: 0;
+    padding: 3px;
+  }
+  .modelTools button {
+    padding: 7px 5px;
+    font-size: 11px;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .modelCanvas {
+    aspect-ratio: 1.15;
+  }
+  .forge .fhead {
+    flex-wrap: wrap;
+  }
+  .forge .fhead .viewSwitch {
+    gap: 2px;
+  }
+  .fhead .viewSwitch button {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+  .modelTools button:nth-child(-n + 4) {
+    flex: 1;
+  }
+  .forge .fhead small {
+    display: none;
+  }
+  .partLabels span {
+    font-size: 9px;
+  }
+  .forge .fhead .fshow {
+    font-size: 11px;
+  }
+  .forge .fhead:has(.fshow) > div:last-child {
+    margin-left: auto;
+  }
+}
+.partLabels span {
+  max-width: 172px;
+}
+@media (max-width: 480px) {
+  .forge .fgroup .fmodes button {
+    font-size: 11px;
+    padding: 8px 2px;
+  }
+  .forge .fgroup .fmodes {
+    gap: 3px;
+  }
+}

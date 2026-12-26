@@ -1,0 +1,194 @@
+1
+00:00:00,360 --> 00:00:03,924
+Say you’re helping someone build
+a model rocket over a video call.
+
+2
+00:00:04,006 --> 00:00:05,804
+You say, “Look at that fin.”
+
+3
+00:00:06,002 --> 00:00:07,929
+And they go, “Which one?”
+
+4
+00:00:08,127 --> 00:00:12,167
+With GhostHand, I can point to
+the exact part, right on your desk.
+
+5
+00:00:12,307 --> 00:00:13,223
+Here’s how.
+
+6
+00:00:13,491 --> 00:00:16,370
+On your phone, tap “Start a session.”
+
+7
+00:00:16,637 --> 00:00:20,073
+Allow the camera and microphone,
+then send me the code.
+
+8
+00:00:20,620 --> 00:00:22,314
+I type it into my laptop.
+
+9
+00:00:22,756 --> 00:00:24,926
+Now we’re looking at the same workbench.
+
+10
+00:00:25,275 --> 00:00:27,806
+First, I need somewhere
+to put our rocket.
+
+11
+00:00:27,887 --> 00:00:30,835
+I switch on the virtual mat,
+choose the angled view,
+
+12
+00:00:30,837 --> 00:00:33,170
+and line up the green corners
+with your desk.
+
+13
+00:00:33,611 --> 00:00:35,538
+See those little scratches in the wood?
+
+14
+00:00:35,736 --> 00:00:37,999
+They give the camera something to track.
+
+15
+00:00:38,441 --> 00:00:40,066
+I click “Pin to surface.”
+
+16
+00:00:40,415 --> 00:00:43,514
+Once we both see “Surface pinned,”
+you can move.
+
+17
+00:00:43,712 --> 00:00:45,453
+Next, I open Forge.
+
+18
+00:00:45,651 --> 00:00:49,900
+You can describe a model for the AI
+to build, or use a ready-made one.
+
+19
+00:00:50,098 --> 00:00:51,258
+I’ll pick the rocket.
+
+20
+00:00:51,340 --> 00:00:54,160
+Let’s turn it around
+so you can see the fins.
+
+21
+00:00:54,602 --> 00:00:58,677
+Now I close the editor,
+and there it is, on your phone.
+
+22
+00:00:59,026 --> 00:01:01,231
+Watch what happens
+when you move the camera.
+
+23
+00:01:01,313 --> 00:01:04,331
+The rocket stays beside
+that same patch of wood.
+
+24
+00:01:04,877 --> 00:01:08,139
+If we lose sight of the desk,
+the model disappears.
+
+25
+00:01:08,406 --> 00:01:11,389
+Bring the wood grain back into view,
+and it’s back.
+
+26
+00:01:11,657 --> 00:01:12,701
+Now you try.
+
+27
+00:01:13,050 --> 00:01:14,733
+I switch on hand control.
+
+28
+00:01:15,001 --> 00:01:17,090
+Give it a second to see the empty desk.
+
+29
+00:01:17,532 --> 00:01:19,656
+Pinch at the base and lift your hand.
+
+30
+00:01:20,097 --> 00:01:21,653
+See the shadow pull away?
+
+31
+00:01:22,001 --> 00:01:23,684
+Pinch with your other hand, too.
+
+32
+00:01:24,033 --> 00:01:25,554
+Twist to turn the rocket.
+
+33
+00:01:25,601 --> 00:01:27,736
+Spread your hands to make it bigger.
+
+34
+00:01:27,934 --> 00:01:28,944
+And let go.
+
+35
+00:01:29,293 --> 00:01:30,465
+Remember that fin?
+
+36
+00:01:30,906 --> 00:01:33,634
+I select the arrow tool
+and drag towards it.
+
+37
+00:01:33,774 --> 00:01:34,807
+Watch your phone.
+
+38
+00:01:34,854 --> 00:01:35,759
+Right there.
+
+39
+00:01:36,201 --> 00:01:39,985
+Now we both know exactly
+which fin we’re talking about.
+
+40
+00:01:40,334 --> 00:01:42,214
+So why put the fins at the tail?
+
+41
+00:01:42,412 --> 00:01:47,055
+When the rocket tips, the air pushes
+on the fins, behind its centre of mass.
+
+42
+00:01:47,404 --> 00:01:50,561
+That helps turn the nose back
+into the direction of flight.
+
+43
+00:01:50,759 --> 00:01:51,931
+That’s GhostHand.
+
+44
+00:01:52,199 --> 00:01:55,240
+One shared model,
+even when we’re miles apart.
