@@ -48,6 +48,7 @@ import Studio from './Studio'
 import { Layers, Ruler } from 'lucide-react'
 const relay = import.meta.env.VITE_REALTIME_URL
 const socket = io(relay || location.origin, {
+  addTrailingSlash: Boolean(relay || !import.meta.env.VITE_SOCKET_PATH),
   path: relay ? '/socket.io' : import.meta.env.VITE_SOCKET_PATH || '/socket.io',
   autoConnect: false,
   transports: ['websocket'],

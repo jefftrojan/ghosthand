@@ -63,6 +63,9 @@ const server = tls
     )
   : http.createServer(application)
 const socketOptions = {
+  ...(process.env.GHOSTHAND_FUNCTION === '1'
+    ? { path: '/api/realtime', addTrailingSlash: false, transports: ['websocket'], serveClient: false }
+    : {}),
   maxHttpBufferSize: 1100000,
   pingInterval: 9000,
   pingTimeout: 10000,
@@ -367,7 +370,7 @@ setInterval(() => {
       close(r)
 }, 60000).unref()
 export default server
-if (process.argv[1] && ['server.mjs', 'lan.mjs'].includes(process.argv[1].split(/[\\/]/).pop()) && !env.VERCEL)
+if (process.env.GHOSTHAND_FUNCTION !== '1' && process.argv[1] && ['server.mjs', 'lan.mjs'].includes(process.argv[1].split(/[\\/]/).pop()) && !env.VERCEL)
   server.listen(port, env.HOST || '127.0.0.1', () =>
   console.log(
     'GhostHand',

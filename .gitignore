@@ -17,3 +17,5 @@ forge-dist
 *.p12
 *.log
 coverage/
+
+build/

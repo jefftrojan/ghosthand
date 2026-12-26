@@ -2,7 +2,7 @@
 
 A student shows a workbench on their phone. A tutor joins from a laptop, puts a 3D rocket on the desk and points at a fin. The student can turn the rocket by hand while both people watch.
 
-[Watch the demo](public/demo.mp4) · [Pitch deck](public/GhostHand-Pitch.pdf) · [Judge walkthrough](docs/JUDGES.md) · [Architecture](docs/ARCHITECTURE.md) · [Vercel deployment](docs/DEPLOY.md) · [Credits](docs/CREDITS.md)
+[Open GhostHand](https://ghosthand-ivory.vercel.app/) · [Watch the demo](https://ghosthand-ivory.vercel.app/demo.html) · [Pitch deck](public/GhostHand-Pitch.pdf) · [Judge walkthrough](docs/JUDGES.md) · [Architecture](docs/ARCHITECTURE.md) · [Vercel deployment](docs/DEPLOY.md) · [Credits](docs/CREDITS.md)
 
 ![Laptop and phone displaying the same arrow on a rocket in a simulated camera feed](docs/shared-arrow.jpg)
 

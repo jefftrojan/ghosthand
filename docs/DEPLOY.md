@@ -4,7 +4,7 @@
 
 ## What runs where
 
-Vercel serves the Vite client, pitch PDF and demo. The browser uses WebSocket transport at `/api/realtime/socket.io`. The Node Function exports the HTTP server with Socket.IO attached. The app uses WebRTC by default. Forge samples work without keys. Public builds disable paid generation and speech. Keep the local .env and certificates off Vercel and GitHub.
+Vercel serves the Vite client, pitch PDF and demo. The browser uses WebSocket transport at `/api/realtime`. The Node Function exports the HTTP server with Socket.IO attached. The app uses WebRTC by default. Forge samples work without keys. Public builds disable paid generation and speech. Keep the local .env and certificates off Vercel and GitHub.
 
 **Use short sessions for this MVP.** The function has a 300-second duration limit. A socket can close at that boundary. Room state exists only in the process that created it. Two clients on different instances or a cold restart can lose the room even when both have a good network connection. A regional deployment alone cannot guarantee affinity. The automatic reconnect feature needs the original room to survive. See [Vercel WebSockets](https://vercel.com/docs/functions/websockets).
 

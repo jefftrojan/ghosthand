@@ -5,6 +5,7 @@ const clients = []
 async function join(ticket) {
   const s = io(url, {
     forceNew: true,
+    ...(process.env.FUNCTION_TEST ? { path: '/api/realtime', addTrailingSlash: false } : {}),
     transports: ['websocket'],
     rejectUnauthorized: false,
   })

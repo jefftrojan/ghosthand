@@ -1,6 +1,6 @@
 {
   "framework": "vite",
-  "buildCommand": "VITE_SOCKET_PATH=/api/realtime/socket.io npm run build",
+  "buildCommand": "npm run build:vercel",
   "outputDirectory": "dist",
   "functions": { "api/realtime.js": { "maxDuration": 300 } },
   "rewrites": [
